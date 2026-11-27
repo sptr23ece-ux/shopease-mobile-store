@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopEase — Premium Mobile Store</title>
+  <meta name="description" content="Shop the latest smartphones, accessories, and exclusive deals at ShopEase — a premium online mobile store.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B1%3C/text%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="home">
+  <div data-app-header></div>
+
+  <main class="container-fluid px-3 px-lg-5 py-4">
+    <!-- Hero -->
+    <section class="hero mb-5 fade-up">
+      <div class="row g-0">
+        <div class="col-lg-6 hero-inner">
+          <span class="badge-pill">Premium Mobile Shopping</span>
+          <h1>Discover Phones. Deliver Delight.</h1>
+          <p class="mt-3">Browse curated smartphones from Apple, Samsung, OnePlus, Google, and more. Save to wishlist, checkout in seconds, and track every order — all in one elegant store.</p>
+          <div class="d-flex gap-2 flex-wrap mt-4">
+            <a href="/products.html" class="btn btn-brand btn-lg" data-testid="hero-shop-btn"><i class="bi bi-bag"></i> Shop Now</a>
+            <a href="/products.html?featured=1" class="btn btn-outline-light btn-lg"><i class="bi bi-stars"></i> Featured Deals</a>
+          </div>
+          <div class="row g-3 mt-4 text-white-50 small">
+            <div class="col-4"><i class="bi bi-truck fs-4 text-white"></i><div>Free shipping over ₹999</div></div>
+            <div class="col-4"><i class="bi bi-shield-check fs-4 text-white"></i><div>1-year warranty</div></div>
+            <div class="col-4"><i class="bi bi-arrow-counterclockwise fs-4 text-white"></i><div>7-day returns</div></div>
+          </div>
+        </div>
+        <div class="col-lg-6 p-4 d-flex align-items-center">
+          <div id="heroCarousel" class="hero-carousel carousel slide w-100" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1592286927505-1def25115558?auto=format&fit=crop&w=1200&q=80" alt="Latest phones"></div>
+              <div class="carousel-item"><img src="https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&w=1200&q=80" alt="Deals"></div>
+              <div class="carousel-item"><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=80" alt="Accessories"></div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top brands -->
+    <section class="mb-5">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Top Brands</div>
+          <h2 class="section-title">Shop by your favourite brand</h2>
+        </div>
+        <a class="btn btn-ghost" href="/products.html">View all <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="d-flex flex-wrap gap-2" data-top-brands></div>
+    </section>
+
+    <!-- Featured -->
+    <section class="mb-5">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Featured</div>
+          <h2 class="section-title">Hand-picked for you</h2>
+        </div>
+        <a class="btn btn-ghost" href="/products.html?featured=1">Browse featured <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row" data-featured-grid></div>
+    </section>
+
+    <!-- Trending -->
+    <section class="mb-5">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Trending Now</div>
+          <h2 class="section-title">What everyone's buying</h2>
+        </div>
+        <a class="btn btn-ghost" href="/products.html?trending=1">See trending <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row" data-trending-grid></div>
+    </section>
+
+    <!-- Latest -->
+    <section class="mb-5">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Just In</div>
+          <h2 class="section-title">Latest arrivals</h2>
+        </div>
+        <a class="btn btn-ghost" href="/products.html?latest=1">Explore latest <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row" data-latest-grid></div>
+    </section>
+
+    <!-- Value strip -->
+    <section class="mb-5">
+      <div class="row g-3">
+        <div class="col-md-3"><div class="soft-card text-center"><i class="bi bi-truck fs-1 text-warning"></i><h5 class="mt-2 mb-1">Free Delivery</h5><small class="text-muted">On orders over ₹999</small></div></div>
+        <div class="col-md-3"><div class="soft-card text-center"><i class="bi bi-shield-check fs-1 text-success"></i><h5 class="mt-2 mb-1">Genuine Products</h5><small class="text-muted">100% authentic</small></div></div>
+        <div class="col-md-3"><div class="soft-card text-center"><i class="bi bi-arrow-counterclockwise fs-1 text-info"></i><h5 class="mt-2 mb-1">Easy Returns</h5><small class="text-muted">7-day return policy</small></div></div>
+        <div class="col-md-3"><div class="soft-card text-center"><i class="bi bi-headset fs-1 text-danger"></i><h5 class="mt-2 mb-1">24/7 Support</h5><small class="text-muted">We're here to help</small></div></div>
+      </div>
+    </section>
+  </main>
+
+  <div data-app-footer></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
